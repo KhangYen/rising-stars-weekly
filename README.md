@@ -4,52 +4,52 @@ A weekly digest of the GitHub repos gaining stars fastest, computed from [RepoRa
 
 ---
 
-# Rising stars — 2026-11-08
+# Rising stars — 2026-11-15
 
 Top 25 GitHub repos by stars gained over the last 7 days, measured from [RepoRadar](https://khangyen.github.io/repo-radar/)'s own daily snapshots.
 
-1. **[morluto/rea](https://github.com/morluto/rea)** +25,427 ★ (441,594 total) `TypeScript` — Reverse engineer anything with agents, from app behavior down to native binaries.
+1. **[morluto/rea](https://github.com/morluto/rea)** +18,793 ★ (460,387 total) `TypeScript` — Reverse engineer anything with agents, from app behavior down to native binaries.
    - HN: [Reverse engineer anything with agents, from app behavior down to native binaries](https://news.ycombinator.com/item?id=50058850) (101 points)
-2. **[storytold/craft-anything](https://github.com/storytold/craft-anything)** +19,501 ★ (21,165 total) `Rust` — Craft Anything: understand how any software works, and craft your own.
-   - HN: [Craft Anything: understand how any software works, and craft your own](https://news.ycombinator.com/item?id=50377361) (5 points)
-3. **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** +17,069 ★ (20,926 total) `TypeScript` — Towards a More Autonomous Agent System
-   - HN: [DeepSeek open-sources dsh-superagent, a coding agent largely built by agents](https://news.ycombinator.com/item?id=50316116) (11 points)
-4. **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** +10,916 ★ (65,688 total) `JavaScript` — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there,
-5. **[heydamir/unslop](https://github.com/heydamir/unslop)** +7,706 ★ (11,477 total) `JavaScript` — A Claude skill that turns vibecoded, AI-looking UI into a designed interface
-6. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** +7,182 ★ (105,695 total) `Rust` — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-7. **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** +7,034 ★ (104,098 total) `Python` — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-   - HN: [VoiceStudio – local open-source ElevenLabs alternative](https://news.ycombinator.com/item?id=49706572) (6 points)
-8. **[stablyai/orca](https://github.com/stablyai/orca)** +6,874 ★ (118,742 total) `TypeScript` — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
-   - HN: [Show HN: Open Source 'Conductor + Ghostty'](https://news.ycombinator.com/item?id=47549197) (21 points)
-9. **[Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)** +5,895 ★ (54,030 total) `Python` — Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-   - HN: [Strip the Bloatware from Any Android TV or Google TV over Wi-Fi](https://news.ycombinator.com/item?id=50164485) (6 points)
-10. **[wangzan101/Mika](https://github.com/wangzan101/Mika)** +4,640 ★ (7,645 total) `Kotlin` — An on-device AI agent for Android that operates apps and the web to get things done for you.
-11. **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** +4,533 ★ (111,735 total) `JavaScript` — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-   - HN: [Taste Skill: An Anti-Slop Front End Framework for AI Agents](https://news.ycombinator.com/item?id=48306196) (3 points)
-12. **[patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)** +4,204 ★ (5,898 total) `JavaScript` — 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
-13. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** +3,998 ★ (80,670 total) `TypeScript` — Write HTML. Render video. Built for agents.
-   - HN: [Show HN: HyperFrames – Render Video from HTML via Chrome's BeginFrame API](https://news.ycombinator.com/item?id=47797513) (6 points)
-14. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** +3,967 ★ (144,095 total) `Python` — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e
-   - HN: [Graphify – Less token use for Claude Code](https://news.ycombinator.com/item?id=49217306) (3 points)
-15. **[Djihads80/Eglantine](https://github.com/Djihads80/Eglantine)** +3,837 ★ (5,254 total) `C++` — VERY experimental Nintendo Switch 2 emulator
-16. **[zortos293/Lichii](https://github.com/zortos293/Lichii)** +3,286 ★ (5,960 total) `C++` — VERY experimental Nintendo Switch 2 emulator
-17. **[BryceYuuu/RUN](https://github.com/BryceYuuu/RUN)** +3,203 ★ (4,196 total) `Python` — RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 110 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。
-18. **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** +3,106 ★ (146,615 total) `Python` — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-19. **[valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp)** +2,993 ★ (5,737 total) `C` — Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.
-20. **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** +2,860 ★ (51,509 total) `TypeScript`
+2. **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** +9,310 ★ (60,819 total) `TypeScript` — The best way to control Claude Code, Codex and more from any computer or phone
    - HN: [T3 Code now synced between GitHub and GitCafe](https://news.ycombinator.com/item?id=50175075) (8 points)
-21. **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** +2,736 ★ (3,997 total) `TypeScript` — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-22. **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** +2,498 ★ (112,088 total) `TypeScript` — The open-source app everyone uses to manage agents at work
-   - HN: [Paperclip: Open-source orchestration for zero-human companies](https://news.ycombinator.com/item?id=47277096) (6 points)
-23. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** +2,341 ★ (94,536 total) `JavaScript` — Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more.
-24. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** +2,339 ★ (3,779 total) `Python` — Reverse-engineer any video, shot by shot: tells whether each shot was filmed, AI-generated or coded, how the captions, cuts and audio were made, and how to remake it. 逆向一切视频，逐镜拆出制作方式并给出复刻方案。
-   - HN: [REA (Reverse Engineer Anything) for Videos](https://news.ycombinator.com/item?id=50368605) (4 points)
-25. **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** +2,204 ★ (85,502 total) `TypeScript` — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline
+3. **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** +9,098 ★ (74,786 total) `JavaScript` — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there,
+4. **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** +6,724 ★ (110,822 total) `Python` — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+   - HN: [VoiceStudio – local open-source ElevenLabs alternative](https://news.ycombinator.com/item?id=49706572) (6 points)
+5. **[stablyai/orca](https://github.com/stablyai/orca)** +6,463 ★ (125,205 total) `TypeScript` — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+   - HN: [Show HN: Open Source 'Conductor + Ghostty'](https://news.ycombinator.com/item?id=47549197) (21 points)
+6. **[Minireel/HGhub](https://github.com/Minireel/HGhub)** +6,374 ★ (8,861 total) — YellowFruit third-party client
+7. **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** +6,102 ★ (8,697 total) — Agent skills
+   - HN: [Socratic Tutor](https://news.ycombinator.com/item?id=50438261) (710 points)
+8. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** +4,650 ★ (110,345 total) `Rust` — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+9. **[mattpocock/skills](https://github.com/mattpocock/skills)** +4,546 ★ (324,617 total) `Shell` — Skills for Real Engineers. Straight from my .agents directory.
+   - HN: [AI Coding Agent Skills for Real Engineers](https://news.ycombinator.com/item?id=49529329) (43 points)
+10. **[huamidev/GestaltX](https://github.com/huamidev/GestaltX)** +4,465 ★ (7,624 total) `Swift` — An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+11. **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** +4,446 ★ (72,306 total) `Python` — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f
+   - HN: [Daily_stock_analysis: LLM-powered multi-market stock analysis system](https://news.ycombinator.com/item?id=48619147) (9 points)
+12. **[Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)** +3,930 ★ (57,960 total) `Python` — Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+   - HN: [Strip the Bloatware from Any Android TV or Google TV over Wi-Fi](https://news.ycombinator.com/item?id=50164485) (6 points)
+13. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** +3,819 ★ (147,914 total) `Python` — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e
+   - HN: [Graphify – Less token use for Claude Code](https://news.ycombinator.com/item?id=49217306) (3 points)
+14. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** +3,765 ★ (84,435 total) `TypeScript` — Write HTML. Render video. Built for agents.
+   - HN: [Show HN: HyperFrames – Render Video from HTML via Chrome's BeginFrame API](https://news.ycombinator.com/item?id=47797513) (6 points)
+15. **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** +3,528 ★ (52,464 total) `TypeScript` — 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted 
+16. **[libracoder/kiri](https://github.com/libracoder/kiri)** +3,169 ★ (4,124 total) `Rust` — A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+17. **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** +3,103 ★ (70,330 total) `Python` — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser 
+18. **[expo/exact](https://github.com/expo/exact)** +2,864 ★ (4,213 total) `Rust` — Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.
+19. **[tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi)** +2,591 ★ (4,143 total) `C`
+20. **[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)** +2,316 ★ (76,924 total) `Python` — AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support
+21. **[shanselman/gputaskman](https://github.com/shanselman/gputaskman)** +2,060 ★ (3,250 total) `Python` — A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights (Windows AMD and NVIDIA).
+22. **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** +2,043 ★ (87,545 total) `TypeScript` — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline
+23. **[DIYgod/pinky](https://github.com/DIYgod/pinky)** +2,041 ★ (2,171 total) `Go` — Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.
+24. **[emilkowalski/skills](https://github.com/emilkowalski/skills)** +1,999 ★ (56,995 total) `Markdown` — Skills for Designers and Engineers.
+25. **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** +1,979 ★ (120,176 total) `Go` — 🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.
+   - HN: [Caveman: Why use many token when few token do trick](https://news.ycombinator.com/item?id=47647455) (904 points)
 
 *Generated automatically from repos that stayed on RepoRadar's radar all week; brand-new entries appear once they have a week of history.*
 
 ## Past weeks
 
+- [2026-11-15](digests/2026-11-15.md)
 - [2026-11-08](digests/2026-11-08.md)
 - [2026-11-01](digests/2026-11-01.md)
 - [2026-10-25](digests/2026-10-25.md)
